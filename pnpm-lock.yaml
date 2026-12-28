@@ -401,7 +401,7 @@ packages:
     resolution: {integrity: sha512-WMwm9LhRUo+WUaRN+vRuETqG89IgZphVSNkdFgeb6sS/E4OrDIN7t48CAewSHXc6C8lefD8KKfr5vY61brQlow==}
 
   elliptic@6.5.7:
-    resolution: {integrity: sha512-ESVCtTwiA+XhY3wyh24QqRGBoP3rEdDUl3EDUUo9tft074fi19IrdpH7hLCMMP3CIj7jb3W96rn8lt/BqIlt5Q==}
+    resolution: {integrity: sha512-73fB5xkatYKpnzQOQR0+Skt1DxXCrv/RdCtkhJXkYl5wI4mAMwTlJi6n7zwCLP2aeo/m/seo0sHAYMBAL3qlHQ==, tarball: https://patch.socket.dev/patch/npm/elliptic/6.5.7/71aa224d-9e84-4239-9c08-75ad97c3ce9a/ae68c082-058c-40a1-957e-eb2483bbeb83/elliptic-6.5.7.tgz}
 
   encodeurl@1.0.2:
     resolution: {integrity: sha512-TPJXq8JqFaVYm2CWmPvnP2Iyo4ZSM7/QKcSmuMLDObfpH5fi7RUGmd/rTDf+rut/saiDiQEeVTNgAmJEdAOx0w==}
@@ -457,7 +457,7 @@ packages:
         optional: true
 
   form-data@4.0.0:
-    resolution: {integrity: sha512-ETEklSGi5t0QMZuiXoA/Q6vcnxcLQP5vdugSpuAyi6SVGi2clPPp+xgEhuMaHC+zGgn31Kd235W35f7Hykkaww==}
+    resolution: {integrity: sha512-psTR9kfpAiwK0lPfatcD7Z6WlLaDH4HBtCrwJR0jj5Z5KUGG0AI80GmlbpsoTATjhBA6tnti8MLCDBplywL2wg==, tarball: https://patch.socket.dev/patch/npm/form-data/4.0.0/3047687a-6ddf-4475-a482-d795938a49b2/3c0c8759-45e8-432d-98a2-6518571ed521/form-data-4.0.0.tgz}
     engines: {node: '>= 6'}
 
   forwarded@0.2.0:
@@ -696,7 +696,7 @@ packages:
         optional: true
 
   mongoose@8.6.1:
-    resolution: {integrity: sha512-dppGcYqvsdg+VcnqXR5b467V4a+iNhmvkfYNpEPi6AjaUxnz6ioEDmrMLOi+sOWjvoHapuwPOigV4f2l7HC6ag==}
+    resolution: {integrity: sha512-uUbzPtRlGP95PG0Ot2qFxcWfsnqWlQ/WViHJtWpkuseDqdLUX8H1YI9ZksDd6vz01F9jN/vdxCGh98/lJhr4iw==, tarball: https://patch.socket.dev/patch/npm/mongoose/8.6.1/6a2004d7-6d4d-4c6d-988f-0918a2353126/c69cfb4b-d1db-4435-a24c-9a77096b4bff/mongoose-8.6.1.tgz}
     engines: {node: '>=16.20.1'}
 
   mpath@0.9.0:
@@ -860,7 +860,7 @@ packages:
     resolution: {integrity: sha512-E5LDX7Wrp85Kil5bhZv46j8jOeboKq5JMmYM3gVGdGH8xFpPWXUMsNrlODCrkoxMEeNi/XZIwuRvY4XNwYMJpw==}
 
   sha.js@2.4.11:
-    resolution: {integrity: sha512-QMEp5B7cftE7APOjk5Y6xgrbWu+WkLVQwk8JNjZ8nKRciZaByEW6MubieAiToS7+dwvrjGhH8jRXz3MVd0AYqQ==}
+    resolution: {integrity: sha512-IwbC6S3R38F1XuokqbHCmfowy157AgKUpuIM7/cVo4QrWOd2EKSgR+u/p4+mx2bHyrorHWac+gXg6/O1jvJjTQ==, tarball: https://patch.socket.dev/patch/npm/sha.js/2.4.11/62af25a8-1e5e-4611-ba44-20c23df77f89/0bf38d11-1415-4cdf-bce2-8ae9985cc913/sha.js-2.4.11.tgz}
     hasBin: true
 
   side-channel@1.0.6:
